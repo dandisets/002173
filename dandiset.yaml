@@ -31,8 +31,8 @@ assetsSummary:
   variableMeasured:
   - ElectricalSeries
   - ElectrodeGroup
-citation: Fletcher, David (2026) Rat Focal Cortical Epilepsy EEG (Version draft) [Data
-  set]. DANDI Archive. https://dandiarchive.org/dandiset/002173/draft
+citation: Fletcher, David (2026) Rat Focal Cortical Epilepsy EEG (Version 0.261230.1814)
+  [Data set]. DANDI Archive. https://doi.org/10.48324/dandi.002173/0.261230.1814
 contributor:
 - affiliation: []
   email: dmf00013@mix.wvu.edu
@@ -42,9 +42,11 @@ contributor:
   - dcite:ContactPerson
   schemaKey: Person
 dateCreated: '2026-12-11T16:37:17.519130+00:00'
+datePublished: '2026-12-30T18:14:20.702533+00:00'
 description: EEG data for validation of FeCl3 model of focal cortical epilepsy
+doi: 10.48324/dandi.002173/0.261230.1814
 ethicsApproval: []
-id: DANDI:002173/draft
+id: DANDI:002173/0.261230.1814
 identifier: DANDI:002173
 keywords:
 - rat
@@ -54,12 +56,25 @@ keywords:
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
-- https://api.dandiarchive.org/api/dandisets/002173/versions/draft/assets/
+- https://dandiarchive.s3.amazonaws.com/dandisets/002173/0.261230.1814/assets.yaml
 name: Rat Focal Cortical Epilepsy EEG
+publishedBy:
+  endDate: '2026-12-30T18:14:20.702533+00:00'
+  id: urn:uuid:c0609259-d70e-4307-914a-bbb7545e078b
+  name: DANDI publish
+  schemaKey: PublishActivity
+  startDate: '2026-12-30T18:14:20.702533+00:00'
+  wasAssociatedWith:
+  - id: urn:uuid:3a04fd70-beed-4d45-a4c3-e019c6f78e49
+    identifier: RRID:SCR_017571
+    name: DANDI API
+    schemaKey: Software
+    version: 0.1.0
 relatedResource: []
+releaseNotes: Added 2 more subjects (WVU042 and WVU045)
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0
-url: https://dandiarchive.org/dandiset/002173/draft
-version: draft
+url: https://dandiarchive.org/dandiset/002173/0.261230.1814
+version: 0.261230.1814
 wasGeneratedBy: []
